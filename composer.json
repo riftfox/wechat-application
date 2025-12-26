@@ -1,0 +1,23 @@
+{
+    "name": "riftfox/wechat-application",
+    "description": "Interface definitions and testing utilities for WeChat application development in PHP.",
+    "type": "library",
+    "require-dev": {
+        "codeception/codeception": "^4.2@beta",
+        "codeception/module-phpbrowser": "^1.0.0",
+        "codeception/module-asserts": "2.0.x-dev"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Riftfox\\WeChatApplication\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sun-Choi Yau",
+            "email": "riftfox.dev@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
